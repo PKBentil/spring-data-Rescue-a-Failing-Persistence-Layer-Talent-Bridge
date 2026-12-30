@@ -1,0 +1,2745 @@
+=== staging: one dashboard refresh (watch the SQL log) ===
+2026-12-30T16:40:13.498Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.email,
+        c1_0.name,
+        c1_0.notes 
+    from
+        candidate c1_0
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.email,
+        c1_0.name,
+        c1_0.notes 
+    from
+        candidate c1_0
+2026-12-30T16:40:13.569Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.585Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.585Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.592Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.596Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.596Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.596Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.602Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.602Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.602Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.610Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.610Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.610Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.610Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.619Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.621Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.623Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.625Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.627Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.627Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.627Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.630Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.630Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.630Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.635Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.635Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.640Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.640Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.643Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.643Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.643Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.651Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.658Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.661Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.662Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.664Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.664Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.664Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.664Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.670Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.670Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.670Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.670Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.676Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.676Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.679Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.683Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.685Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.686Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.688Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.690Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.693Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.695Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.697Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.699Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.699Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.703Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.703Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.703Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.703Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.713Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.715Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.717Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.720Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.720Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.724Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.725Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.727Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.731Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.731Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.731Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.736Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.736Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.740Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.742Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.752Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.755Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.760Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.762Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.762Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.762Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.766Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.768Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.768Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.770Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.770Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.776Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.776Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.776Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.776Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.776Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.785Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.787Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.787Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.787Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.793Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.793Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.793Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.801Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.804Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.806Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.808Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.812Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.813Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.814Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.817Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.817Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.817Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.817Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.817Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.826Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.826Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.831Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.833Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.835Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.835Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.837Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.840Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.840Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+2026-12-30T16:40:13.843Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+Hibernate: 
+    select
+        a1_0.candidate_id,
+        a1_0.id,
+        a1_0.date,
+        a1_0.job_ref,
+        a1_0.score 
+    from
+        applications a1_0 
+    where
+        a1_0.candidate_id=?
+120 dashboard lines
+=== staging: import a batch that repeats an earlier row ===
+2026-12-30T16:40:13.851Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        import_audit
+        (at, batch_ref, row_count, status, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        import_audit
+        (at, batch_ref, row_count, status, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-12-30T16:40:14.062Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        applications a1_0 
+    where
+        a1_0.job_ref=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        a1_0.id 
+    from
+        applications a1_0 
+    where
+        a1_0.job_ref=? 
+    fetch
+        first ? rows only
+2026-12-30T16:40:14.087Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        c1_0.id,
+        c1_0.email,
+        c1_0.name,
+        c1_0.notes 
+    from
+        candidate c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.email,
+        c1_0.name,
+        c1_0.notes 
+    from
+        candidate c1_0 
+    where
+        c1_0.id=?
+2026-12-30T16:40:14.097Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        applications
+        (candidate_id, date, job_ref, score, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        applications
+        (candidate_id, date, job_ref, score, id) 
+    values
+        (?, ?, ?, ?, default)
+2026-12-30T16:40:14.111Z DEBUG 12760 --- [candidates-persistence] [           main] org.hibernate.SQL                        : 
+    select
+        a1_0.id 
+    from
+        applications a1_0 
+    where
+        a1_0.job_ref=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        a1_0.id 
+    from
+        applications a1_0 
+    where
+        a1_0.job_ref=? 
+    fetch
+        first ? rows only
+import failed: Row REF-1-2 has already been imported
+=== now check the database: how many rows from BATCH-RERUN persisted, and is there an audit record for it? ===

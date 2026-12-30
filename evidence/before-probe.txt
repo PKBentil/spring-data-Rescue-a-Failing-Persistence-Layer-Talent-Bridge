@@ -1,0 +1,11 @@
+osiv=off GET /api/dashboard status=200 statements=121 entities=600 connHeldWhileWritingBody=0 bytes=5147 ms=1459 body=["Akosua M. 1: 4 applications, total 1000.0","Kwame O. 1: 4 applications, total 1000.0","Yaa B. 1: 4 applications, total 1000.0","Kofi A. 1:
+osiv=off GET /api/candidates status=500 statements=1 entities=120 connHeldWhileWritingBody=0 bytes=110 ms=121 body={"timestamp":"2026-12-30T16:42:15.219Z","status":500,"error":"Internal Server Error","path":"/api/candidates"}
+afterSim apps=[{ID=481, CANDIDATE_ID=1, JOB_REF=NEW-1, SCORE=50.0}]
+afterSim audit=[{ID=1, AT=2026-12-30 16:42:18.207108, BATCH_REF=BATCH-RERUN, ROW_COUNT=3, STATUS=STARTED}]
+unknown -> java.lang.IllegalArgumentException: No candidate 99999
+afterUnknown apps=[] audit=[{BATCH_REF=BATCH-RERUN, STATUS=STARTED}]
+osiv=on GET /api/dashboard status=200 statements=121 entities=601 connHeldWhileWritingBody=1 bytes=5147 ms=122 body=["Akosua M. 1: 5 applications, total 1050.0","Kwame O. 1: 4 applications, total 1000.0","Yaa B. 1: 4 applications, total 1000.0","Kofi A. 1:
+osiv=on GET /api/dashboard status=200 statements=121 entities=601 connHeldWhileWritingBody=1 bytes=5147 ms=94 body=["Akosua M. 1: 5 applications, total 1050.0","Kwame O. 1: 4 applications, total 1000.0","Yaa B. 1: 4 applications, total 1000.0","Kofi A. 1:
+osiv=on GET /api/candidates status=200 statements=121 entities=601 connHeldWhileWritingBody=1 bytes=6119 ms=201 body=[{"id":1,"name":"Akosua M. 1","applicationCount":5},{"id":2,"name":"Kwame O. 1","applicationCount":4},{"id":3,"name":"Yaa B. 1","application
+search nomatch=0 injected=120
+indexes=[{INDEX_NAME=PRIMARY_KEY_5, TABLE_NAME=IMPORT_AUDIT, INDEX_TYPE_NAME=PRIMARY KEY}, {INDEX_NAME=PRIMARY_KEY_C, TABLE_NAME=APPLICATIONS, INDEX_TYPE_NAME=PRIMARY KEY}, {INDEX_NAME=FK8G6JK7LCPAHGHXEWHULG8BIS8_INDEX_C, TABLE_NAME=APPLICATIONS, INDEX_TYPE_NAME=INDEX}, {INDEX_NAME=PRIMARY_KEY_C4, TABLE_NAME=CANDIDATE, INDEX_TYPE_NAME=PRIMARY KEY}]
