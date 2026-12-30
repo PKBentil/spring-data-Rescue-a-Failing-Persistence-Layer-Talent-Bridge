@@ -1,0 +1,6 @@
+# Redis for your caching work. Start: docker compose up -d   Stop: docker compose down
+services:
+  redis:
+    image: redis:7.4-alpine
+    ports:
+      - "6379:6379"
