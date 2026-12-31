@@ -5,7 +5,9 @@ import java.time.LocalDate;
 @Entity
 @Table(name = "applications",
         // The database refuses a repeated job reference even if two imports run at the same moment.
-        uniqueConstraints = @UniqueConstraint(name = "uk_applications_job_ref", columnNames = "job_ref"))
+        uniqueConstraints = @UniqueConstraint(name = "uk_applications_job_ref", columnNames = "job_ref"),
+        // Not every database indexes foreign keys by itself (PostgreSQL does not), and the dashboard joins on this one.
+        indexes = @Index(name = "ix_applications_candidate", columnList = "candidate_id"))
 public class Application {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
