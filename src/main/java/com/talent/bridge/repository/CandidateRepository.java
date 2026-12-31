@@ -1,6 +1,9 @@
 package com.talent.bridge.repository;
+import com.talent.bridge.dto.CandidateView;
 import com.talent.bridge.dto.DashboardRow;
 import com.talent.bridge.model.Candidate;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 
@@ -15,4 +18,12 @@ public interface CandidateRepository extends JpaRepository<Candidate, Long> {
             group by c.id, c.name
             order by c.id""")
     List<DashboardRow> findDashboardRows();
+
+    // Counts applications only for the candidates on the page. The fixed order keeps pages from overlapping.
+    @Query(value = """
+            select new com.talent.bridge.dto.CandidateView(c.id, c.name, size(c.applications))
+            from Candidate c
+            order by c.id""",
+            countQuery = "select count(c) from Candidate c")
+    Page<CandidateView> findPage(Pageable pageable);
 }

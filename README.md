@@ -30,7 +30,7 @@ refreshes the dashboard and runs the import.
 
 Endpoints:
 
-- `GET /api/candidates` lists every candidate, all at once
+- `GET /api/candidates?page=0&size=20` lists candidates a page at a time (at most 100 per page)
 - `GET /api/dashboard` returns the dashboard figures; it is read on every refresh
 
 When you run the staging profile, read the log carefully and then inspect the
