@@ -1,47 +1,48 @@
 package com.talent.bridge.service;
 import com.talent.bridge.dto.ImportRow;
 import com.talent.bridge.exception.ImportException;
-import com.talent.bridge.model.Application;
-import com.talent.bridge.model.ImportAudit;
-import com.talent.bridge.model.Candidate;
-import com.talent.bridge.repository.ApplicationRepository;
-import com.talent.bridge.repository.ImportAuditRepository;
-import com.talent.bridge.repository.CandidateRepository;
 import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
 
-import java.time.LocalDate;
-import java.time.LocalDateTime;
 import java.util.List;
 
+// Runs an import as three separate transactions: record the attempt, save the rows, record a failure.
+// Deliberately not @Transactional: a transaction here would hold one connection while the audit
+// waits for a second, which can exhaust the pool under load.
 @Service
 public class ImportService {
 
-    private final CandidateRepository candidates;
-    private final ApplicationRepository applications;
-    private final ImportAuditRepository audits;
+    private static final String UNKNOWN_IMPORTER = "unknown";
 
-    public ImportService(CandidateRepository candidates, ApplicationRepository applications, ImportAuditRepository audits) {
-        this.candidates = candidates;
-        this.applications = applications;
-        this.audits = audits;
+    private final ImportAuditService audit;
+    private final ImportBatchWriter writer;
+
+    public ImportService(ImportAuditService audit, ImportBatchWriter writer) {
+        this.audit = audit;
+        this.writer = writer;
+    }
+
+    public void importBatch(String batchRef, List<ImportRow> rows) throws ImportException {
+        importBatch(batchRef, UNKNOWN_IMPORTER, rows);
     }
 
     // Import a batch of applications. We must always have an audit record of every attempt,
     // even one that fails.
-    @Transactional
-    public void importBatch(String batchRef, List<ImportRow> rows) throws ImportException {
-        audits.save(new ImportAudit(batchRef, rows.size(), "STARTED", LocalDateTime.now()));
+    public void importBatch(String batchRef, String importedBy, List<ImportRow> rows) throws ImportException {
+        Long auditId = audit.recordStarted(batchRef, importedBy, rows.size());
+        try {
+            writer.write(auditId, rows);
+        } catch (ImportException | RuntimeException e) {
+            recordFailure(auditId, e);
+            throw e;
+        }
+    }
 
-        for (ImportRow r : rows) {
-            if (applications.existsByJobRef(r.jobRef())) {
-                throw new ImportException("Row " + r.jobRef() + " has already been imported");
-            }
-            Candidate p = candidates.findById(r.candidateId())
-                    .orElseThrow(() -> new IllegalArgumentException("No candidate " + r.candidateId()));
-            Application c = new Application(r.score(), r.jobRef(), LocalDate.now());
-            p.addApplication(c);
-            applications.save(c);
+    // If recording the failure also fails, the caller still sees why the import failed.
+    private void recordFailure(Long auditId, Exception cause) {
+        try {
+            audit.recordFailed(auditId, cause.getMessage());
+        } catch (RuntimeException e) {
+            cause.addSuppressed(e);
         }
     }
 }
