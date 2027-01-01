@@ -1,5 +1,6 @@
 package com.talent.bridge.service;
 import com.talent.bridge.dto.ImportRow;
+import com.talent.bridge.event.DashboardFiguresChanged;
 import com.talent.bridge.exception.ImportException;
 import com.talent.bridge.model.Application;
 import com.talent.bridge.model.Candidate;
@@ -7,6 +8,7 @@ import com.talent.bridge.model.ImportAudit;
 import com.talent.bridge.repository.ApplicationRepository;
 import com.talent.bridge.repository.CandidateRepository;
 import com.talent.bridge.repository.ImportAuditRepository;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -22,11 +24,14 @@ public class ImportBatchWriter {
     private final CandidateRepository candidates;
     private final ApplicationRepository applications;
     private final ImportAuditRepository audits;
+    private final ApplicationEventPublisher events;
 
-    public ImportBatchWriter(CandidateRepository candidates, ApplicationRepository applications, ImportAuditRepository audits) {
+    public ImportBatchWriter(CandidateRepository candidates, ApplicationRepository applications,
+                             ImportAuditRepository audits, ApplicationEventPublisher events) {
         this.candidates = candidates;
         this.applications = applications;
         this.audits = audits;
+        this.events = events;
     }
 
     // rollbackFor is needed because ImportException is checked, and Spring commits on checked exceptions by default.
@@ -47,5 +52,6 @@ public class ImportBatchWriter {
 
         // Commits together with the rows, so COMPLETED always means the rows are really there.
         audit.markCompleted(LocalDateTime.now());
+        events.publishEvent(new DashboardFiguresChanged());
     }
 }

@@ -21,7 +21,7 @@ Needs JDK 21 and Maven. Docker is needed only for Redis, when you work on cachin
 mvn test                                                   # the team's tests: they pass
 mvn spring-boot:run                                        # starts the app and seeds staging-sized data
 mvn spring-boot:run -Dspring-boot.run.profiles=staging     # reproduces the staging behaviour
-docker compose up -d                                       # starts Redis, for your caching design
+docker compose up -d                                       # starts Redis, which caches the dashboard
 ```
 
 The **SQL query log is your evidence.** Hibernate is configured to log every
@@ -31,7 +31,7 @@ refreshes the dashboard and runs the import.
 Endpoints:
 
 - `GET /api/candidates?page=0&size=20` lists candidates a page at a time (at most 100 per page)
-- `GET /api/dashboard` returns the dashboard figures; it is read on every refresh
+- `GET /api/dashboard` returns the dashboard figures; cached in Redis, cleared after each import
 
 When you run the staging profile, read the log carefully and then inspect the
 database (what persisted, what did not) to work out what happened and why.
