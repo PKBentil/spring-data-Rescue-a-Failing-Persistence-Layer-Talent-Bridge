@@ -1,0 +1,9 @@
+afterSim apps=[]
+afterSim audit=[{ID=1, AT=2027-01-01 14:14:00.545444, BATCH_REF=BATCH-RERUN, FAILURE_REASON=Row REF-1-2 has already been imported, FINISHED_AT=2027-01-01 14:14:00.62894, IMPORTED_BY=unknown, ROW_COUNT=3, STATUS=FAILED}]
+unknown -> java.lang.IllegalArgumentException: No candidate 99999
+afterUnknown apps=[] audit=[{BATCH_REF=BATCH-RERUN, STATUS=FAILED}, {BATCH_REF=BATCH-UNKNOWN, STATUS=FAILED}]
+osiv=off GET /api/dashboard status=200 statements=1 entities=0 connHeldWhileWritingBody=0 bytes=5147 ms=506 body=["Akosua M. 1: 4 applications, total 1000.0","Kwame O. 1: 4 applications, total 1000.0","Yaa B. 1: 4 applications, total 1000.0","Kofi A. 1:
+osiv=off cached GET /api/dashboard status=200 statements=0 entities=0 connHeldWhileWritingBody=0 bytes=5147 ms=8 body=["Akosua M. 1: 4 applications, total 1000.0","Kwame O. 1: 4 applications, total 1000.0","Yaa B. 1: 4 applications, total 1000.0","Kofi A. 1:
+osiv=off GET /api/candidates status=200 statements=2 entities=0 connHeldWhileWritingBody=0 bytes=1078 ms=144 body={"content":[{"id":1,"name":"Akosua M. 1","applicationCount":4},{"id":2,"name":"Kwame O. 1","applicationCount":4},{"id":3,"name":"Yaa B. 1","
+search nomatch=0 injected=0
+indexes=[{INDEX_NAME=PRIMARY_KEY_5, TABLE_NAME=IMPORT_AUDIT, INDEX_TYPE_NAME=PRIMARY KEY}, {INDEX_NAME=PRIMARY_KEY_C, TABLE_NAME=APPLICATIONS, INDEX_TYPE_NAME=PRIMARY KEY}, {INDEX_NAME=IX_APPLICATIONS_CANDIDATE, TABLE_NAME=APPLICATIONS, INDEX_TYPE_NAME=INDEX}, {INDEX_NAME=UK_APPLICATIONS_JOB_REF_INDEX_C, TABLE_NAME=APPLICATIONS, INDEX_TYPE_NAME=UNIQUE INDEX}, {INDEX_NAME=FKRGD9WAUV407DA5EBSXCNB4F91_INDEX_C, TABLE_NAME=APPLICATIONS, INDEX_TYPE_NAME=INDEX}, {INDEX_NAME=PRIMARY_KEY_C4, TABLE_NAME=CANDIDATE, INDEX_TYPE_NAME=PRIMARY KEY}]

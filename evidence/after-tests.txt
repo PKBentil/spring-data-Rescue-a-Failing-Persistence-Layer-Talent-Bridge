@@ -1,0 +1,40 @@
+DashboardCacheTests
+  pass cacheIsClearedOnlyAfterTheImportCommits
+  pass successfulImportShowsOnTheNextRefresh
+  pass secondRefreshDoesNotTouchTheDatabase
+  pass failedImportLeavesTheCacheAlone
+DashboardQueryTests
+  pass oneQueryHoweverManyCandidatesThereAre
+  pass figuresAreCorrectIncludingCandidatesWithNoApplications
+ImportHistoryTests
+  pass listsEveryAttemptNewestFirst
+  pass findsTheImportBehindAnApplicationInOneQuery
+  pass failedImportsShowWhoRanThemAndWhyNothingWasSaved
+  pass applicationsThatWereNotImportedHaveNoImport
+  pass unknownStatusIsRefused
+ImportTransactionTests
+  pass auditSurvivesEvenWhenTheCallersOwnTransactionRollsBack
+  pass successfulImportRecordsWhoImportedEachApplicationAndWhen
+  pass databaseItselfRefusesARepeatedJobReference
+  pass repeatedRowRollsBackTheWholeBatchAndKeepsTheAudit
+  pass unknownCandidateRollsBackTheWholeBatchAndKeepsTheAudit
+  pass rowRejectedByTheDatabaseRollsBackTheWholeBatchAndKeepsTheAudit
+PersistenceTests
+  pass cleanImportSucceeds
+  pass dashboardProducesASummary
+RedisDownTests
+  pass dashboardAndImportsStillWork
+SearchTests
+  pass namesContainingAnApostropheCanBeFound
+  pass findsCandidatesByPartOfTheirName
+  pass searchTextIsNeverTreatedAsSql(String)[1]
+  pass searchTextIsNeverTreatedAsSql(String)[2]
+  pass searchTextIsNeverTreatedAsSql(String)[3]
+WebRequestTests
+  pass connectionIsReturnedBeforeTheResponseIsWritten(String)[1]
+  pass connectionIsReturnedBeforeTheResponseIsWritten(String)[2]
+  pass unreasonablePagesAreRefused(String)[1]
+  pass unreasonablePagesAreRefused(String)[2]
+  pass unreasonablePagesAreRefused(String)[3]
+  pass unreasonablePagesAreRefused(String)[4]
+  pass candidatesArePagedByTheDatabase

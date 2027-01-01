@@ -1,45 +1,34 @@
 # Talent Bridge: Persistence Layer
 
-Starter repository for the **Spring Data** applied lab. Read the lab brief
-alongside this repository; it explains the business, what you must deliver, and
-how your work is assessed.
+My submission for the **Spring Data** applied lab: a persistence layer for a job board's candidates and
+applications, built on Spring Data JPA (with an in-memory H2 database) on Spring Boot 4.1.
 
-## What this is
-
-The persistence layer for a recruiter's candidates and applications, built on Spring Data JPA (with an in-memory
-H2 database) on Spring Boot 4.1. The team's tests pass, so it looks healthy. In
-staging, with staging-sized data, it misbehaves: the dashboard is slow, a failed
-import leaves the data in a strange state, and the audit record is not what anyone
-expects. Your job is to run the autopsy, find out why from the evidence, and fix
-it, without changing what the code is supposed to do.
+The starter passed its tests but failed in staging: a slow dashboard, half-saved imports, unreliable
+audit records and connections held too long. This repository holds the diagnosis, the fixes and the evidence.
 
 ## Running it
 
-Needs JDK 21 and Maven. Docker is needed only for Redis, when you work on caching.
+Needs JDK 21 and Maven. Docker is needed only for Redis; without it the app still works, but nothing is cached.
 
 ```bash
-mvn test                                                   # the team's tests: they pass
+mvn test                                                   # all the tests; they need neither Docker nor Redis
 mvn spring-boot:run                                        # starts the app and seeds staging-sized data
-mvn spring-boot:run -Dspring-boot.run.profiles=staging     # reproduces the staging behaviour
+mvn spring-boot:run -Dspring-boot.run.profiles=staging     # runs the staging simulation
 docker compose up -d                                       # starts Redis, which caches the dashboard
 ```
 
-The **SQL query log is your evidence.** Hibernate is configured to log every
-statement and to print query statistics; watch the console while the staging run
-refreshes the dashboard and runs the import.
+Hibernate logs every SQL statement to the console.
 
 Endpoints:
 
 - `GET /api/candidates?page=0&size=20` lists candidates a page at a time (at most 100 per page)
 - `GET /api/dashboard` returns the dashboard figures; cached in Redis, cleared after each import
 - `GET /api/imports?status=FAILED` lists import attempts, newest first: who, when, outcome and failure reason
-- `GET /api/imports/for-application?jobRef=NEW-1` shows which import brought in an application
+- `GET /api/imports/for-application?jobRef=...` shows which import brought in an application
 
-When you run the staging profile, read the log carefully and then inspect the
-database (what persisted, what did not) to work out what happened and why.
+## The write-up
 
-## What to hand in
-
-See the lab brief: DIAGNOSIS.md (with the query-log evidence), the fixes with
-before-and-after evidence, and a short design note. The shipped tests must still
-pass. You will talk through your work in a live review.
+- [DIAGNOSIS.md](DIAGNOSIS.md): what I observed before changing any code
+- [docs/WRITTEN-DIAGNOSIS.md](docs/WRITTEN-DIAGNOSIS.md): root causes ranked by risk, the fixes, and before-and-after evidence
+- [docs/DESIGN.md](docs/DESIGN.md): transactions, caching, storage, saved searches, and the extra improvement
+- [evidence/](evidence/): the raw query logs and test results
