@@ -7,9 +7,11 @@ import com.talent.bridge.service.DashboardService;
 import jakarta.persistence.EntityManagerFactory;
 import org.hibernate.SessionFactory;
 import org.hibernate.stat.Statistics;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.cache.CacheManager;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -23,6 +25,11 @@ class DashboardQueryTests {
     @Autowired CandidateRepository candidates;
     @Autowired ApplicationRepository applications;
     @Autowired EntityManagerFactory emf;
+    @Autowired CacheManager cacheManager;
+
+    // These tests are about the query, so each refresh starts with nothing cached.
+    @BeforeEach
+    void emptyCache() { cacheManager.getCache("dashboard").clear(); }
 
     @Test
     void oneQueryHoweverManyCandidatesThereAre() {
@@ -51,6 +58,7 @@ class DashboardQueryTests {
 
     private long statementsForOneRefresh() {
         Statistics statistics = emf.unwrap(SessionFactory.class).getStatistics();
+        emptyCache();
         statistics.clear();
         dashboard.summary();
         return statistics.getPrepareStatementCount();

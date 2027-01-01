@@ -10,6 +10,7 @@ import org.junit.jupiter.params.provider.ValueSource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.context.TestComponent;
+import org.springframework.cache.CacheManager;
 import org.springframework.context.annotation.Import;
 import org.springframework.core.MethodParameter;
 import org.springframework.http.MediaType;
@@ -34,6 +35,7 @@ class WebRequestTests {
     @Autowired WebApplicationContext context;
     @Autowired EntityManagerFactory emf;
     @Autowired ConnectionProbe probe;
+    @Autowired CacheManager cacheManager;
 
     MockMvc mvc;
     Statistics statistics;
@@ -41,6 +43,7 @@ class WebRequestTests {
     @BeforeEach
     void setUp() {
         mvc = MockMvcBuilders.webAppContextSetup(context).build();
+        cacheManager.getCache("dashboard").clear();
         statistics = emf.unwrap(SessionFactory.class).getStatistics();
         statistics.clear();
         probe.connectionsInUse = -1;

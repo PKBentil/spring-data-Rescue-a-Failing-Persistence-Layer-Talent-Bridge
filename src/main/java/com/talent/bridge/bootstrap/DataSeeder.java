@@ -1,9 +1,11 @@
 package com.talent.bridge.bootstrap;
+import com.talent.bridge.event.DashboardFiguresChanged;
 import com.talent.bridge.model.Application;
 import com.talent.bridge.model.Candidate;
 import com.talent.bridge.repository.ApplicationRepository;
 import com.talent.bridge.repository.CandidateRepository;
 import org.springframework.boot.CommandLineRunner;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -19,10 +21,12 @@ public class DataSeeder implements CommandLineRunner {
 
     private final CandidateRepository candidates;
     private final ApplicationRepository applications;
+    private final ApplicationEventPublisher events;
 
-    public DataSeeder(CandidateRepository candidates, ApplicationRepository applications) {
+    public DataSeeder(CandidateRepository candidates, ApplicationRepository applications, ApplicationEventPublisher events) {
         this.candidates = candidates;
         this.applications = applications;
+        this.events = events;
     }
 
     @Override
@@ -38,5 +42,6 @@ public class DataSeeder implements CommandLineRunner {
                 applications.save(c);
             }
         }
+        events.publishEvent(new DashboardFiguresChanged());
     }
 }
