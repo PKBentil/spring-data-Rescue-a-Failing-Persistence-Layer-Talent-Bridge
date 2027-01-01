@@ -26,4 +26,7 @@ public interface CandidateRepository extends JpaRepository<Candidate, Long> {
             order by c.id""",
             countQuery = "select count(c) from Candidate c")
     Page<CandidateView> findPage(Pageable pageable);
+
+    // Spring Data sends the text as a parameter and escapes % and _, so it is only ever treated as text.
+    List<Candidate> findByNameContainingOrderById(String text);
 }
