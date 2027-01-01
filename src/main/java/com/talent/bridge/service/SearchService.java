@@ -1,21 +1,21 @@
 package com.talent.bridge.service;
 import com.talent.bridge.model.Candidate;
-import jakarta.persistence.EntityManager;
-import jakarta.persistence.PersistenceContext;
+import com.talent.bridge.repository.CandidateRepository;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 
 @Service
 public class SearchService {
 
-    @PersistenceContext
-    private EntityManager em;
+    private final CandidateRepository candidates;
+
+    public SearchService(CandidateRepository candidates) { this.candidates = candidates; }
 
     // Find candidates whose name contains the given text.
-    @SuppressWarnings("unchecked")
+    @Transactional(readOnly = true)
     public List<Candidate> searchByName(String q) {
-        String sql = "SELECT * FROM candidate WHERE name LIKE '%" + q + "%'";
-        return em.createNativeQuery(sql, Candidate.class).getResultList();
+        return candidates.findByNameContainingOrderById(q);
     }
 }
